@@ -1,6 +1,6 @@
 {
-    "version":  "2.3.8.5",
-    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v2.3.8.5/apex-2.3.8.5.zip",
-    "sha256":  "8778c7e8d204aeae6a5ab89e456b0bfb1ded45ec1e84d2abae6efa440bff8e7f",
-    "notes":  "IGG changed its sign-in screen again. Apex now presses 'Login with Password' on the new email-and-code screen when it signs an account in or links one. Creating IGG logins now signs up straight on that screen: it enters the email, sends the code, enters the code and presses 'Log in/Sign Up'."
+    "version":  "2.3.8.6",
+    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v2.3.8.6/apex-2.3.8.6.zip",
+    "sha256":  "8f177b1b5653ec73ae141d0088f0e2124a13e1ff2d675c5007a7aa58e34fcfbb",
+    "notes":  "Supply tab laid out like the engine's: who gets the resources, an Inventory grid and a Bag grid (also offered on the portal). The account Settings tab is redesigned: a Quick Board of pinned controls, nine groups, push a card to ticked accounts, undo, compare two accounts, presets and safety alerts. Settings > Other Settings, Rename, Mass Relocator, Build Spam, Guild Manager, Shield, Refresh Access Key, Redeem Gift Code, Backup Accounts and Save Configuration now open Apex's own windows. Link accounts to IGG logins is redesigned. Guild Fest Easy mode, a client finder, a Columns panel and saved screen choices."
 }
