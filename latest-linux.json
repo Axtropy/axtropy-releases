@@ -1,6 +1,6 @@
 {
-    "version":  "2.3.8.0",
-    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v2.3.8.0-linux/apex-2.3.8.0-linux.zip",
-    "sha256":  "bdbbc723fe008c489babe430bf3c9d1e86cc9370ffcb0567ebd3fce6fb1e1599",
-    "notes":  "Fixes a crash that restarted Apex every few minutes on large fleets: a half-started account could kill the whole process. Apex now keeps its per-account logs folder under 1 GB so it cannot fill the disk. Applying a template no longer fails on every account when the template holds an empty section. Linux build: no tray icon or browser launch under Wine, and no account cap."
+    "version":  "2.3.8.6",
+    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v2.3.8.6-linux/apex-2.3.8.6-linux.zip",
+    "sha256":  "e8fb2e7e98057799e489842b541e3a334963ee5ae2ff9cd6812a071b17b7f515",
+    "notes":  "Supply tab redesign, Account Settings Quick Board (push/undo/compare/presets), native popups (Other Settings, Rename, Mass Relocator, Build Spam, Guild Manager, Shield, Refresh Access Key, Redeem Gift Code, Backup Accounts, Save Config), redesigned IGG Linker, Guild Fest Easy mode, client finder, and Columns panel. Linux: native Wine TripleDES acc.json persistence (TieredCompilation=false), 3-5s jittered staggered start pacing, 6h/24h 10K-safe Escrow debounce, and Direct-Edge PWA sw.js v2."
 }
