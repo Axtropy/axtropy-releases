@@ -1,6 +1,6 @@
 {
-    "version":  "2.3.8.6",
-    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v2.3.8.6/apex-2.3.8.6.zip",
-    "sha256":  "8f177b1b5653ec73ae141d0088f0e2124a13e1ff2d675c5007a7aa58e34fcfbb",
-    "notes":  "Supply tab laid out like the engine's: who gets the resources, an Inventory grid and a Bag grid (also offered on the portal). The account Settings tab is redesigned: a Quick Board of pinned controls, nine groups, push a card to ticked accounts, undo, compare two accounts, presets and safety alerts. Settings > Other Settings, Rename, Mass Relocator, Build Spam, Guild Manager, Shield, Refresh Access Key, Redeem Gift Code, Backup Accounts and Save Configuration now open Apex's own windows. Link accounts to IGG logins is redesigned. Guild Fest Easy mode, a client finder, a Columns panel and saved screen choices."
+    "version":  "2.3.8.7",
+    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v2.3.8.7/apex-2.3.8.7.zip",
+    "sha256":  "9979d35258cbf6c1f23ce4fa01afba45c3259bd9daa9ab79ce4cf96efd553694",
+    "notes":  "Apex is now the only builder. The engine's own Build Mode is gone: an account set to Engine builds with Apex, and the engine's auto-build stays off. New building settings per account: priority order with target levels, priority only, a level limit, auto-place a number of each building, ignore building types, and switches for the second queue, renting it with gems, and economy upgrades. When the next upgrade cannot be paid for, both queues take the next one that can instead of waiting. Guild Fest Easy ignores the advanced Complete missions checkbox. The phone app keeps working when its live connection drops."
 }
