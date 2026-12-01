@@ -1,6 +1,6 @@
 {
-  "version": "2.3.8.8",
-  "url": "https://github.com/Axtropy/axtropy-releases/releases/download/v2.3.8.8/apex-2.3.8.8.zip",
-  "sha256": "d6489df6873830064e62b6f78b5d2c32dd8817779f8db6b9c44f347a21a253bb",
-  "notes": "Research tab and Army tab modelled on LordsHelper: research tree priority with per-tech targets, troop targets, skirmish armies, Lunar Foundry, with the game's own pictures. Settings labels shown in full."
+  "version": "2.3.8.9",
+  "url": "https://github.com/Axtropy/axtropy-releases/releases/download/v2.3.8.9/apex-2.3.8.9.zip",
+  "sha256": "6036202e065243a3547357be58947c11675f946951f6f0dbc712644fd7b63c05",
+  "notes": "Portal support for the Research, Army and Building pages: machines publish the game's research trees, skirmish and building names and icons for the portal, and apply the portal's research order, per-tech targets, builder settings and troop targets."
 }
