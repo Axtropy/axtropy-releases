@@ -1,6 +1,6 @@
 {
-    "version":  "2.3.8.7",
-    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v2.3.8.7/apex-2.3.8.7.zip",
-    "sha256":  "9979d35258cbf6c1f23ce4fa01afba45c3259bd9daa9ab79ce4cf96efd553694",
-    "notes":  "Apex is now the only builder. The engine's own Build Mode is gone: an account set to Engine builds with Apex, and the engine's auto-build stays off. New building settings per account: priority order with target levels, priority only, a level limit, auto-place a number of each building, ignore building types, and switches for the second queue, renting it with gems, and economy upgrades. When the next upgrade cannot be paid for, both queues take the next one that can instead of waiting. Guild Fest Easy ignores the advanced Complete missions checkbox. The phone app keeps working when its live connection drops."
+  "version": "2.3.8.8",
+  "url": "https://github.com/Axtropy/axtropy-releases/releases/download/v2.3.8.8/apex-2.3.8.8.zip",
+  "sha256": "d6489df6873830064e62b6f78b5d2c32dd8817779f8db6b9c44f347a21a253bb",
+  "notes": "Research tab and Army tab modelled on LordsHelper: research tree priority with per-tech targets, troop targets, skirmish armies, Lunar Foundry, with the game's own pictures. Settings labels shown in full."
 }
