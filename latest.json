@@ -1,6 +1,6 @@
 {
-  "version": "2.3.8.9",
-  "url": "https://github.com/Axtropy/axtropy-releases/releases/download/v2.3.8.9/apex-2.3.8.9.zip",
-  "sha256": "6036202e065243a3547357be58947c11675f946951f6f0dbc712644fd7b63c05",
-  "notes": "Portal support for the Research, Army and Building pages: machines publish the game's research trees, skirmish and building names and icons for the portal, and apply the portal's research order, per-tech targets, builder settings and troop targets."
+  "version": "2.3.9.0",
+  "url": "https://github.com/Axtropy/axtropy-releases/releases/download/v2.3.9.0/apex-2.3.9.0.zip",
+  "sha256": "269056c060fcd6d9887470a3e46bf86501a43d2823bf4ff9c81e03412232212d",
+  "notes": "Hunting, Talents, Heroes, Colosseum, Familiars and Schedule tabs (with Apex time zone and Shield first), collapsible Development sidebar category, Overview account panel, One Trainer, Use gems / Open bags, and full portal support (GameDataPublisher and RelaySync)."
 }
