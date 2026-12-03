@@ -1,6 +1,6 @@
 {
-  "version": "2.3.9.0",
-  "url": "https://github.com/Axtropy/axtropy-releases/releases/download/v2.3.9.0/apex-2.3.9.0.zip",
-  "sha256": "269056c060fcd6d9887470a3e46bf86501a43d2823bf4ff9c81e03412232212d",
-  "notes": "Hunting, Talents, Heroes, Colosseum, Familiars and Schedule tabs (with Apex time zone and Shield first), collapsible Development sidebar category, Overview account panel, One Trainer, Use gems / Open bags, and full portal support (GameDataPublisher and RelaySync)."
+  "version": "2.3.9.1",
+  "url": "https://github.com/Axtropy/axtropy-releases/releases/download/v2.3.9.1/apex-2.3.9.1.zip",
+  "sha256": "dabf39b920d6ad0b1fa543b6a801760ee9c6208200ea48177b64e39716d74a8d",
+  "notes": "Fixes the Relay tick failing with \"JsonSerializerOptions instance must specify a TypeInfoResolver\" whenever a portal change was applied to an account."
 }
