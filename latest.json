@@ -1,6 +1,6 @@
 {
-    "version":  "2.3.9.2",
-    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v2.3.9.2/apex-2.3.9.2.zip",
-    "sha256":  "be8ad3c167f6141698374f56a32b5bb0df1e6bdd8bb09f0f4178d8974432d836",
-    "notes":  "Settings and automation parity across Boosts, Vergeway, Chests, Rankings, Guild Bash, Crusade, Arena and War events, Minigames, Event Shops, Dailies, Trove, Gathering, Supply, Guild, Hive and Schedule. Built-in Kingdom Labors, Free Shop, Forge Gifts, Expedition Puzzle, Lucky Cards and Treasure Trove actions are now wired. Guild chat !wake, !summon, !love, !execute. Fixes the desktop app asking for the Chrome import extension. Hardens the relay HTTP/2 connection."
+    "version":  "2.3.9.3",
+    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v2.3.9.3/apex-2.3.9.3.zip",
+    "sha256":  "29b9e92bb4646d847feeccacd63c104888d0dee3946d301510336827bcf18569",
+    "notes":  "Publishes the guild roster to the portal so Authorized users and Guild management forms offer a member dropdown. Includes the full 2.3.9.2 settings and automation parity."
 }
