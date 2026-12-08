@@ -1,6 +1,6 @@
 {
-  "version": "2.3.9.1",
-  "url": "https://github.com/Axtropy/axtropy-releases/releases/download/v2.3.9.1/apex-2.3.9.1.zip",
-  "sha256": "dabf39b920d6ad0b1fa543b6a801760ee9c6208200ea48177b64e39716d74a8d",
-  "notes": "Fixes the Relay tick failing with \"JsonSerializerOptions instance must specify a TypeInfoResolver\" whenever a portal change was applied to an account."
+    "version":  "2.3.9.2",
+    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v2.3.9.2/apex-2.3.9.2.zip",
+    "sha256":  "be8ad3c167f6141698374f56a32b5bb0df1e6bdd8bb09f0f4178d8974432d836",
+    "notes":  "Settings and automation parity across Boosts, Vergeway, Chests, Rankings, Guild Bash, Crusade, Arena and War events, Minigames, Event Shops, Dailies, Trove, Gathering, Supply, Guild, Hive and Schedule. Built-in Kingdom Labors, Free Shop, Forge Gifts, Expedition Puzzle, Lucky Cards and Treasure Trove actions are now wired. Guild chat !wake, !summon, !love, !execute. Fixes the desktop app asking for the Chrome import extension. Hardens the relay HTTP/2 connection."
 }
