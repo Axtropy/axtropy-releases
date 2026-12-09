@@ -1,6 +1,6 @@
 {
-    "version":  "2.3.9.3",
-    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v2.3.9.3/apex-2.3.9.3.zip",
-    "sha256":  "29b9e92bb4646d847feeccacd63c104888d0dee3946d301510336827bcf18569",
-    "notes":  "Publishes the guild roster to the portal so Authorized users and Guild management forms offer a member dropdown. Includes the full 2.3.9.2 settings and automation parity."
+    "version":  "2.3.9.4",
+    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v2.3.9.4/apex-2.3.9.4.zip",
+    "sha256":  "c35165f3004fce33bdb1939937486d702ad1fb71cf599e040ee1cf7e552eade9",
+    "notes":  "Portal parity: schedule-zone monitor/finish/mixed writes, strict value checks for event and automation settings, per-command boots and spend, boost and chest catalogs with icons, and full block normalisation. Includes 2.3.9.3 guild roster."
 }
