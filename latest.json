@@ -1,6 +1,6 @@
 {
-    "version":  "3.0.1.3",
-    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.1.3/apex-3.0.1.3.zip",
-    "sha256":  "0c38df0cfb05743c96cac2412b91e440b7b6abeb6a03716752ab6caa00f50310",
-    "notes":  "Building section overhaul: Live Builder Status banner (active queues, next step, Castle blocker, and one-click Retry on parked targets), Build Spam engine wiring (ignoreSpamTarget and secondQueueSpamOnly), Quick build presets, Auto-Place live Have/Target \u0026 turf cap alerts, collapsible Ignore chips, Owned buildings inspector, and promoted Base Organiser \u0026 Residents cards."
+    "version":  "3.0.1.4",
+    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.1.4/apex-3.0.1.4.zip",
+    "sha256":  "32bd089036122bfc71c1845e5af8c30b4e51fb1cffd200b9553384c326dd6c1f",
+    "notes":  "Guild Manager role filtering \u0026 idle Leader/Supplier Guild Keeper support, Event 902/903 10-second loop fix, configurable Templates reload pacing (2 s default with live progress), and Apex Log Debug checkbox synced with the engine."
 }
