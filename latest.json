@@ -1,6 +1,6 @@
 {
-    "version":  "3.0.1.1",
-    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.1.1/apex-3.0.1.1.zip",
-    "sha256":  "47f273d1d12e8651dd68b83579056914c18deaedb42d433d25813411f078039e",
-    "notes":  "Relay Client Portal parity: live _guildFest summary and quest board telemetry, remote shield/redeem/refresh one-shot commands via machine_commands, and write-storm-gated _log engine activity tail."
+    "version":  "3.0.1.2",
+    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.1.2/apex-3.0.1.2.zip",
+    "sha256":  "b92b9624333893fcc5ac9621b5ad9d5435b8a7b422178d3db9c3a7a02ee5fe1b",
+    "notes":  "IGG Access Key single/bulk import & full .xlsx/.csv export, operator-only Access Key reveal/copy and expired-key recovery UX, Custom Actions guild chat (SendGuildChat) + schedule/online gating fix, War Prep Chest immediate-buy default, and Exchange Extravaganza defaults (Act, Might: Both, Artifacts: Both/Cheapest)."
 }
