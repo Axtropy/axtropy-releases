@@ -1,6 +1,6 @@
 {
-    "version":  "3.0.0.0",
-    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.0.0/apex-3.0.0.0.zip",
-    "sha256":  "ef492450bd889a93877d1fc85f744b84414a657fdf222ba0ef14a728e1a3a926",
-    "notes":  "OperatorPro built into Apex, org slot allowance hard-cap, dual-mode Guild Fest automation \u0026 icons, Exchange redesign, War Prep Chest default, safe copy/paste settings, and proxy distribution."
+    "version":  "3.0.1.0",
+    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.1.0/apex-3.0.1.0.zip",
+    "sha256":  "85991f96c72e69bfb44343778d72cef48aa01ee7d832df2f3d9a1932834eedd1",
+    "notes":  "Section-wise Templates workspace (47 sections, split events, full Engine+Apex template editor, secret/proxy/timer exclusions), Account Resource \u0026 Spend Ledger (Gems, RSS, SpeedUps, Guild Coins), Research \u0026 Settings scroll persistence, and no-cache UI asset revalidation."
 }
