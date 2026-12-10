@@ -1,6 +1,6 @@
 {
-    "version":  "3.0.1.0",
-    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.1.0/apex-3.0.1.0.zip",
-    "sha256":  "85991f96c72e69bfb44343778d72cef48aa01ee7d832df2f3d9a1932834eedd1",
-    "notes":  "Section-wise Templates workspace (47 sections, split events, full Engine+Apex template editor, secret/proxy/timer exclusions), Account Resource \u0026 Spend Ledger (Gems, RSS, SpeedUps, Guild Coins), Research \u0026 Settings scroll persistence, and no-cache UI asset revalidation."
+    "version":  "3.0.1.1",
+    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.1.1/apex-3.0.1.1.zip",
+    "sha256":  "47f273d1d12e8651dd68b83579056914c18deaedb42d433d25813411f078039e",
+    "notes":  "Relay Client Portal parity: live _guildFest summary and quest board telemetry, remote shield/redeem/refresh one-shot commands via machine_commands, and write-storm-gated _log engine activity tail."
 }
