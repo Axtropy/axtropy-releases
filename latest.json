@@ -1,6 +1,6 @@
 {
-    "version":  "3.0.1.4",
-    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.1.4/apex-3.0.1.4.zip",
-    "sha256":  "32bd089036122bfc71c1845e5af8c30b4e51fb1cffd200b9553384c326dd6c1f",
-    "notes":  "Guild Manager role filtering \u0026 idle Leader/Supplier Guild Keeper support, Event 902/903 10-second loop fix, configurable Templates reload pacing (2 s default with live progress), and Apex Log Debug checkbox synced with the engine."
+    "version":  "3.0.1.5",
+    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.1.5/apex-3.0.1.5.zip",
+    "sha256":  "4825dca82956cc5edec14579f8dafd6895faa0144068080af987ba61e5a28dd4",
+    "notes":  "Fix Event 902/903 10-second retry loop by neutralizing dead side events in both raw and cached MagicEvent tables."
 }
