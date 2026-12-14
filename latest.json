@@ -1,6 +1,6 @@
 {
-    "version":  "3.0.1.5",
-    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.1.5/apex-3.0.1.5.zip",
-    "sha256":  "4825dca82956cc5edec14579f8dafd6895faa0144068080af987ba61e5a28dd4",
-    "notes":  "Fix Event 902/903 10-second retry loop by neutralizing dead side events in both raw and cached MagicEvent tables."
+    "version":  "3.0.1.6",
+    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.1.6/apex-3.0.1.6.zip",
+    "sha256":  "82e1126f069ed8cc494d5b5a960faa07c02d0c0341187579677bac968b533f94",
+    "notes":  "Advanced Builder Engine \u0026 Building Management System (bag policy, reserves, goals, per-building caps, multi-instance policies, manual queue, blueprints, auto-place turf gating), One Trainer (Apex-only troop training fixing target overshoot), real-time DebugLogTap in Apex Log, removed persistent expired Access Key banner, and Bridge poller / RelaySync stall \u0026 serialization hardening."
 }
