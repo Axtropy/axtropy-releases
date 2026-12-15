@@ -1,6 +1,6 @@
 {
-    "version":  "2.3.8.6",
-    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v2.3.8.6-linux/apex-2.3.8.6-linux.zip",
-    "sha256":  "e8fb2e7e98057799e489842b541e3a334963ee5ae2ff9cd6812a071b17b7f515",
-    "notes":  "Supply tab redesign, Account Settings Quick Board (push/undo/compare/presets), native popups (Other Settings, Rename, Mass Relocator, Build Spam, Guild Manager, Shield, Refresh Access Key, Redeem Gift Code, Backup Accounts, Save Config), redesigned IGG Linker, Guild Fest Easy mode, client finder, and Columns panel. Linux: native Wine TripleDES acc.json persistence (TieredCompilation=false), 3-5s jittered staggered start pacing, 6h/24h 10K-safe Escrow debounce, and Direct-Edge PWA sw.js v2."
+  "version": "3.0.1.7",
+  "url": "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.1.7-linux/apex-3.0.1.7-linux.zip",
+  "sha256": "5dcb5452311813ed608520dca8abfb13f6a4eee8897804a5b226ae0bfb57b21a",
+  "notes": "Jet Black theme with solid black fleet rows. Faster repeat account switching, less background polling, and improved fleet updates. Includes Advanced Builder and One Trainer. VECNA now runs separately."
 }
