@@ -1,6 +1,6 @@
 {
-  "version": "3.0.1.7",
-  "url": "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.1.7-linux/apex-3.0.1.7-linux.zip",
-  "sha256": "5dcb5452311813ed608520dca8abfb13f6a4eee8897804a5b226ae0bfb57b21a",
-  "notes": "Jet Black theme with solid black fleet rows. Faster repeat account switching, less background polling, and improved fleet updates. Includes Advanced Builder and One Trainer. VECNA now runs separately."
+    "version":  "3.0.1.8",
+    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.1.8-linux/apex-3.0.1.8-linux.zip",
+    "sha256":  "b1cda3a2bdf4eac443ca93badb744ced45c47e911bbcd04ea51a652fc1c8f7f4",
+    "notes":  "Ordered Relay pending_changes by id.asc to prevent rapid edit overwrites. Single-instance IGG Link guard, blank-screen recovery, guaranteed window close, and Close IGG window button. Default carpet, Winged Boots, and reinforce delays set to 300 ms. Includes reduced repeated file polling and dormant account work."
 }
