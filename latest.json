@@ -1,6 +1,6 @@
 {
-    "version":  "3.0.1.8",
-    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.1.8/apex-3.0.1.8.zip",
-    "sha256":  "764a19217bb9525b66e0c79f3a962da5db13728155a9ebd56581e7f1b3041c1c",
-    "notes":  "Ordered Relay pending_changes by id.asc to prevent rapid edit overwrites. Single-instance IGG Link guard, blank-screen recovery, guaranteed window close, and Close IGG window button. Default carpet, Winged Boots, and reinforce delays set to 300 ms. Includes reduced repeated file polling and dormant account work."
+    "version":  "3.0.1.9",
+    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.1.9/apex-3.0.1.9.zip",
+    "sha256":  "988eecc293c19157248095356e7f96de3343f26b75d2e24366a3111f46c4a4cb",
+    "notes":  "Added the Apex Maintenance Handbrake: detects server maintenance notices and per-account maintenance signals, respects pre-maintenance shielding, halts account starts/reconnects while snapshotting active and queued accounts, runs 1-canary probes to verify game availability before paced fleet resume, and adds UI Maintenance Hold banner and Health controls."
 }
