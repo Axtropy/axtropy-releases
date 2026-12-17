@@ -1,6 +1,6 @@
 {
-    "version":  "3.0.2.0",
-    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.2.0-linux/apex-3.0.2.0-linux.zip",
-    "sha256":  "ea04feeb2ca81d01ad3759defe371344153fca6423d77a3fe9c3dffa0a8a4e5c",
-    "notes":  "Combat \u0026 Auto-Boots improvements: unlocked per-target Winged Boots toggles (Wonders, Castles, Darknests) and \u0027Only speed to rally time\u0027, added 60s War Hall refresh and throttled diagnostics for Vanguard Auto-Boots, added inline Boots (Vanguard) empty-authorization warning in UI, and synced Combat/Boots/Authorization defaults with the Relay portal."
+    "version":  "3.0.2.1",
+    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.2.1-linux/apex-3.0.2.1-linux.zip",
+    "sha256":  "08d6dcd25225a5e690557c2f0c2f43a2c887089c310c4cfb7251ab4c61279ed1",
+    "notes":  "Combat \u0026 Healing fixes: added 60s auth-skip logs and inline UI allowlist warnings for Wonder/Castle auto-join and Carpets (plus CarpetsPage in Relay), wired Healing \u0027Also use normal speedups\u0027 and \u0027Open bags\u0027 into HealGuard, logged outside-carpets \u0027address not proven\u0027 status once, and clarified \u0027Reinforcements (own marches)\u0027 scope."
 }
