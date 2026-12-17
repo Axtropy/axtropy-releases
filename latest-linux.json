@@ -1,6 +1,6 @@
 {
-    "version":  "3.0.1.9",
-    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.1.9-linux/apex-3.0.1.9-linux.zip",
-    "sha256":  "99bd9ca425255880adebf14ef5901cc43d6afbbfe2ebdf3959ac9b3a1660e2c3",
-    "notes":  "Added the Apex Maintenance Handbrake: detects server maintenance notices and per-account maintenance signals, respects pre-maintenance shielding, halts account starts/reconnects while snapshotting active and queued accounts, runs 1-canary probes to verify game availability before paced fleet resume, and adds UI Maintenance Hold banner and Health controls."
+    "version":  "3.0.2.0",
+    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.2.0-linux/apex-3.0.2.0-linux.zip",
+    "sha256":  "ea04feeb2ca81d01ad3759defe371344153fca6423d77a3fe9c3dffa0a8a4e5c",
+    "notes":  "Combat \u0026 Auto-Boots improvements: unlocked per-target Winged Boots toggles (Wonders, Castles, Darknests) and \u0027Only speed to rally time\u0027, added 60s War Hall refresh and throttled diagnostics for Vanguard Auto-Boots, added inline Boots (Vanguard) empty-authorization warning in UI, and synced Combat/Boots/Authorization defaults with the Relay portal."
 }
