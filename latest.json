@@ -1,6 +1,6 @@
 {
-    "version":  "3.0.2.1",
-    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.2.1/apex-3.0.2.1.zip",
-    "sha256":  "cc46766d750b27f48a9aac4e2540e1993a2abe09b88aa9252b31e7a195753553",
-    "notes":  "Combat \u0026 Healing fixes: added 60s auth-skip logs and inline UI allowlist warnings for Wonder/Castle auto-join and Carpets (plus CarpetsPage in Relay), wired Healing \u0027Also use normal speedups\u0027 and \u0027Open bags\u0027 into HealGuard, logged outside-carpets \u0027address not proven\u0027 status once, and clarified \u0027Reinforcements (own marches)\u0027 scope."
+    "version":  "3.0.2.2",
+    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.2.2/apex-3.0.2.2.zip",
+    "sha256":  "d14c10b3939e16e1aed6a3c3901c430129ac30a65c3177ea0e82d4f95fe58d2c",
+    "notes":  "Relay parity \u0026 RDP stability: live Builder status, upcoming queue, decision feed, and Manual Build Queue sync; Maintenance status banner; apex.healing.useGems wiring; paced bulk reloads; UI-only hot-updates; RDP reconnect WebView2 recovery; Watchdog hung-UI auto-recovery, graceful scheduled restarts, and lifecycle holds; 90s RelaySync tick timeout; conservative stuck-connect watchdog; and memory/handle hygiene."
 }
