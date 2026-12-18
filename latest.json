@@ -1,6 +1,6 @@
 {
-    "version":  "3.0.2.6",
-    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.2.6/apex-3.0.2.6.zip",
-    "sha256":  "a2dfea9c7388463c0cd325b5dcfaa7869006fdd489bcde876bd27bbeb46e9693",
-    "notes":  "Vanguard Winged Boots pacing \u0026 disconnect fix: stops sending fallback detail indices on empty/matched rallies, caps post-boot War Hall detail refreshes to at most 2, adds a short human-paced 10-14s pause on server refusals/detail misses while keeping normal 7s speed, and debounces duplicate sendMarshalList refreshes."
+    "version":  "3.0.2.7",
+    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.2.7/apex-3.0.2.7.zip",
+    "sha256":  "b1b7188e719e370a5cc3f852b65070180982003e74ee31b2b6de1ed2eef8af82",
+    "notes":  "Hardens automated IGG import WebView2 handling: marshals CoreWebView2 and FindForm checks onto the UI thread to prevent cross-apartment COM E_NOINTERFACE errors, waits cleanly while CoreWebView2 initializes with a clean window-open retry, recovers from transient Drive script misses while preserving real window-close detection, and stops the window watcher from racing automated imports."
 }
