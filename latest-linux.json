@@ -1,6 +1,6 @@
 {
-    "version":  "3.0.2.5",
-    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.2.5-linux/apex-3.0.2.5-linux.zip",
-    "sha256":  "4cd857c489be4cd646233211b6da9154a341a6355acb9c66f7ee07f79d4f25e6",
-    "notes":  "Winged Boots scheduling \u0026 commands: moved AutoBoots.Tick and HealGuard.Tick onto dedicated background threads so large fleets run Vanguard boots in seconds instead of 6-11 minutes, and clarified the !wings / !boots command usage hint."
+    "version":  "3.0.2.6",
+    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.2.6-linux/apex-3.0.2.6-linux.zip",
+    "sha256":  "808584ec75da28cc09aa25f6bff57a4059cd2d397e6738256903cd5544efaddf",
+    "notes":  "Vanguard Winged Boots pacing \u0026 disconnect fix: stops sending fallback detail indices on empty/matched rallies, caps post-boot War Hall detail refreshes to at most 2, adds a short human-paced 10-14s pause on server refusals/detail misses while keeping normal 7s speed, and debounces duplicate sendMarshalList refreshes."
 }
