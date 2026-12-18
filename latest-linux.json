@@ -1,6 +1,6 @@
 {
-    "version":  "3.0.2.2",
-    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.2.2-linux/apex-3.0.2.2-linux.zip",
-    "sha256":  "19f4687d7f40a5ce407cadf5fe39c335d25f300d2142962bc725dcce93b2436c",
-    "notes":  "Relay parity \u0026 RDP stability: live Builder status, upcoming queue, decision feed, and Manual Build Queue sync; Maintenance status banner; apex.healing.useGems wiring; paced bulk reloads; UI-only hot-updates; RDP reconnect WebView2 recovery; Watchdog hung-UI auto-recovery, graceful scheduled restarts, and lifecycle holds; 90s RelaySync tick timeout; conservative stuck-connect watchdog; and memory/handle hygiene."
+    "version":  "3.0.2.3",
+    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.2.3-linux/apex-3.0.2.3-linux.zip",
+    "sha256":  "e8a1e8762d27da4f4c3a0fa06460fa1d813013d8aba67581b7ecf833166c55b9",
+    "notes":  "Winged Boots fixes: fixed !boots/!wings/reinforce bag stock lookup (CHashTable._objects), stock-aware reinforcement tier selection, adaptive Vanguard War Hall refresh (10s/15s), multi-rally detail verification (ListIndex/DataIndex/gameListIndex), !wings honoring Only speed to rally time, autonomous own-rally-fill boot pickup with maxSteps/dedup guards, ref-counted hall busy holds, arrival-after-boot accounting, empty-stock cooldown, and Boots Wonders/Castles authorization warnings."
 }
