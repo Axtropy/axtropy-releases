@@ -1,6 +1,6 @@
 {
-    "version":  "3.0.2.4",
-    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.2.4-linux/apex-3.0.2.4-linux.zip",
-    "sha256":  "b79f20e8378261fde3e919650df14e62228772cedecb0c6e26a9cc447beb36e3",
-    "notes":  "Winged Boots \u0026 Commands UX: added one-click Boots quick-setup presets (Auto-wing everyone Vanguard / Own fills), live empty-tier and no-target diagnostics, one-click Allow all rallies buttons across Boots/Rallies/Carpets auth warnings, a step-by-step Winged Boots setup guide with live command prefix, added Winged Boots under Commands -\u003e Rallies, and clarified !join/!wings/!setboots help text."
+    "version":  "3.0.2.5",
+    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.2.5-linux/apex-3.0.2.5-linux.zip",
+    "sha256":  "4cd857c489be4cd646233211b6da9154a341a6355acb9c66f7ee07f79d4f25e6",
+    "notes":  "Winged Boots scheduling \u0026 commands: moved AutoBoots.Tick and HealGuard.Tick onto dedicated background threads so large fleets run Vanguard boots in seconds instead of 6-11 minutes, and clarified the !wings / !boots command usage hint."
 }
