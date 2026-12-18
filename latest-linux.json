@@ -1,6 +1,6 @@
 {
-    "version":  "3.0.2.3",
-    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.2.3-linux/apex-3.0.2.3-linux.zip",
-    "sha256":  "e8a1e8762d27da4f4c3a0fa06460fa1d813013d8aba67581b7ecf833166c55b9",
-    "notes":  "Winged Boots fixes: fixed !boots/!wings/reinforce bag stock lookup (CHashTable._objects), stock-aware reinforcement tier selection, adaptive Vanguard War Hall refresh (10s/15s), multi-rally detail verification (ListIndex/DataIndex/gameListIndex), !wings honoring Only speed to rally time, autonomous own-rally-fill boot pickup with maxSteps/dedup guards, ref-counted hall busy holds, arrival-after-boot accounting, empty-stock cooldown, and Boots Wonders/Castles authorization warnings."
+    "version":  "3.0.2.4",
+    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.2.4-linux/apex-3.0.2.4-linux.zip",
+    "sha256":  "b79f20e8378261fde3e919650df14e62228772cedecb0c6e26a9cc447beb36e3",
+    "notes":  "Winged Boots \u0026 Commands UX: added one-click Boots quick-setup presets (Auto-wing everyone Vanguard / Own fills), live empty-tier and no-target diagnostics, one-click Allow all rallies buttons across Boots/Rallies/Carpets auth warnings, a step-by-step Winged Boots setup guide with live command prefix, added Winged Boots under Commands -\u003e Rallies, and clarified !join/!wings/!setboots help text."
 }
