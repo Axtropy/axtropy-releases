@@ -1,6 +1,6 @@
 {
-    "version":  "3.0.2.9",
-    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.2.9-linux/apex-3.0.2.9-linux.zip",
-    "sha256":  "84eae78c1ff0de7eec12a0f8d0fa708a406e5d1a68dd64923bb9b0a80f3f6913",
-    "notes":  "Centralizes CombatPacer rate-limit and disconnect backoff across all combat/speedup/gear/shield flows, fixes Rally Fill/Boots/Carpets/Lead Darknest/Reinforce/Counter/Protection bugs, keeps Boots and Carpets opt-in by default with one-time Farm/Farm+ cleanup, and hardens RelaySync priority, atomic writes, and live combat telemetry. (Linux build)"
+    "version":  "3.0.3.0",
+    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.3.0-linux/apex-3.0.3.0-linux.zip",
+    "sha256":  "d3384def39b7ee4af95cd1c30adbdf2966e056b96248ceb39d2b344106950d31",
+    "notes":  "Fixes Guild Chat delays and missed commands (fixes offline-account watcher crash, ring-buffer/reconnect cursor deafness, single-thread stalls via separate housekeeping thread + per-account FIFO command workers, instant 250ms/event-woken dispatch, and RallyFillExec.Say reply dedup) and adds full client portal Bag/Inventory sync with offline itemCatalog and full item sprite publishing. (Linux build)"
 }
