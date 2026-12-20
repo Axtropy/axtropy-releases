@@ -1,6 +1,6 @@
 {
-    "version":  "3.0.2.8",
-    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.2.8/apex-3.0.2.8.zip",
-    "sha256":  "bd190e76e7c943a95f9353f53dee37546f076d10044e532237902e576bc5dd18",
-    "notes":  "Hardens Boots and Carpets pipelines for KvK multi-rally wars (empty-detail fallback, live WarHall index matching, ref-counted War Hall holds, !go/!carpet command handling, auth checks, and bare !boots status). Enables Gems gathering by default once per non-pool account."
+    "version":  "3.0.2.9",
+    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.2.9/apex-3.0.2.9.zip",
+    "sha256":  "25645c7899b13b574a34cadf41e64b096c37580a2c714d02a794b58a247e03b7",
+    "notes":  "Centralizes CombatPacer rate-limit and disconnect backoff across all combat/speedup/gear/shield flows, fixes Rally Fill/Boots/Carpets/Lead Darknest/Reinforce/Counter/Protection bugs, keeps Boots and Carpets opt-in by default with one-time Farm/Farm+ cleanup, and hardens RelaySync priority, atomic writes, and live combat telemetry."
 }
