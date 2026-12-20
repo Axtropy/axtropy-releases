@@ -1,6 +1,6 @@
 {
-    "version":  "3.0.3.0",
-    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.3.0/apex-3.0.3.0.zip",
-    "sha256":  "8e29a304ff5f63d7e03c8eb15ddb7f9674bc22af9ea3ab92e51fce49987b330d",
-    "notes":  "Fixes Guild Chat delays and missed commands (fixes offline-account watcher crash, ring-buffer/reconnect cursor deafness, single-thread stalls via separate housekeeping thread + per-account FIFO command workers, instant 250ms/event-woken dispatch, and RallyFillExec.Say reply dedup) and adds full client portal Bag/Inventory sync with offline itemCatalog and full item sprite publishing."
+    "version":  "3.0.4.0",
+    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.4.0/apex-3.0.4.0.zip",
+    "sha256":  "be40d29bf3689678f430e638e4eb232300fe6bdd5574921437985312abd3c8c9",
+    "notes":  "Adds Kill Machine direct mode (LeverArbiter priority 40, fast dual-source heal counting, shield suppression, safety triggers for dry bag RSS / infirmary \u003e= 95% / AFK timeout, shelter leader, optional kill gear swap, and Relay sync) plus paid Kill Orders pool runner (1 bot per order, 2-8 tile placement, arrival/completion mail, remote controls, and automatic failover)."
 }
