@@ -1,6 +1,6 @@
 {
-    "version":  "3.0.2.7",
-    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.2.7/apex-3.0.2.7.zip",
-    "sha256":  "b1b7188e719e370a5cc3f852b65070180982003e74ee31b2b6de1ed2eef8af82",
-    "notes":  "Hardens automated IGG import WebView2 handling: marshals CoreWebView2 and FindForm checks onto the UI thread to prevent cross-apartment COM E_NOINTERFACE errors, waits cleanly while CoreWebView2 initializes with a clean window-open retry, recovers from transient Drive script misses while preserving real window-close detection, and stops the window watcher from racing automated imports."
+    "version":  "3.0.2.8",
+    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.2.8/apex-3.0.2.8.zip",
+    "sha256":  "bd190e76e7c943a95f9353f53dee37546f076d10044e532237902e576bc5dd18",
+    "notes":  "Hardens Boots and Carpets pipelines for KvK multi-rally wars (empty-detail fallback, live WarHall index matching, ref-counted War Hall holds, !go/!carpet command handling, auth checks, and bare !boots status). Enables Gems gathering by default once per non-pool account."
 }
