@@ -1,6 +1,6 @@
 {
-    "version":  "3.0.4.1",
-    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.4.1-linux/apex-3.0.4.1-linux.zip",
-    "sha256":  "c51a8ce165c0625036274c2daa0f693c22f77841d14ec1e0333cefde51f12cf0",
-    "notes":  "Fixes idle account \u0027actions too fast or extremely irregular\u0027 bursts and 8s/account fleet loop stalls: gates ArtifactProbe chest queries behind Exchange/Rankings/SoloHell artifact flags and paces 1 chest per \u003e=2s without blocking InboundTap.Watch, spaces Solo/Hell detail requests by 1.5s, and defers optional non-combat event drivers during active IGG rate-limit backoff (leaving safety shields, Kill Machine, commands, read-only probes, supply, and growth untouched). (Linux build)"
+    "version":  "3.0.4.2",
+    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.4.2/apex-3.0.4.2-linux.zip",
+    "sha256":  "676acfd31e1d624118393fb8ae9082b035ab78976c8e927d6559e4d5336e1835",
+    "notes":  "Popularity Boxes live delivery (op 1420 sendGiftItem + op 1421 tap), dedicated Popularity Guild flow (Fill Guilds, roster auto-detect, multi-guild handoff, optional auto-kick), real in-game Popularity icons, PerMonitorV2 DPI shell/cursor fix, and DevExpress legacy toast icon fix."
 }
