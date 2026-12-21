@@ -1,6 +1,6 @@
 {
-    "version":  "3.0.4.2",
-    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.4.2/apex-3.0.4.2-linux.zip",
-    "sha256":  "676acfd31e1d624118393fb8ae9082b035ab78976c8e927d6559e4d5336e1835",
-    "notes":  "Popularity Boxes live delivery (op 1420 sendGiftItem + op 1421 tap), dedicated Popularity Guild flow (Fill Guilds, roster auto-detect, multi-guild handoff, optional auto-kick), real in-game Popularity icons, PerMonitorV2 DPI shell/cursor fix, and DevExpress legacy toast icon fix."
+    "version":  "3.0.4.3",
+    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.4.3/apex-3.0.4.3-linux.zip",
+    "sha256":  "f9a86da1a7f42d14eac2a97f08e26f62053e6884f1b104cf160adba7014bc757",
+    "notes":  "Browser-native Google, Facebook, and IGG popup sign-in via Relay (import_ext_start and encrypted token import_igg routing to IggExtImport), plus browser settings export/import support."
 }
