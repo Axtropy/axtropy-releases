@@ -1,6 +1,6 @@
 {
-    "version":  "3.0.4.4",
-    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.4.4/apex-3.0.4.4.zip",
-    "sha256":  "8060ec49979dc6b27bb8f46795e26a6f831950d1454cc960473b06bc67a1f54d",
-    "notes":  "Guild Manager can now be minimized to a live top-bar status pill while a batch runs. Fixed IGG Management multi-batch account detection, guest bindInfo handling, Create-tab scope refresh, and fail-fast eligibility checks."
+    "version":  "3.0.4.5",
+    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.4.5/apex-3.0.4.5.zip",
+    "sha256":  "dd27e58ef171afc21687ae08dd4667c704ed68f288e7817c31ef3140b575515c",
+    "notes":  "Added WinForms UI-thread stall watchdog, accurate SafePost delivery tracking, Health UI feed latency row, NaN/Infinity guard in tiered fleet serialization, bounded GuildJoin UI invokes with cancellation, RDP reconnect auto-resync, and fleet-scaled stale feed threshold."
 }
