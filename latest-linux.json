@@ -1,6 +1,6 @@
 {
-    "version":  "3.0.4.3",
-    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.4.3/apex-3.0.4.3-linux.zip",
-    "sha256":  "f9a86da1a7f42d14eac2a97f08e26f62053e6884f1b104cf160adba7014bc757",
-    "notes":  "Browser-native Google, Facebook, and IGG popup sign-in via Relay (import_ext_start and encrypted token import_igg routing to IggExtImport), plus browser settings export/import support."
+    "version":  "3.0.4.4",
+    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.4.4/apex-3.0.4.4-linux.zip",
+    "sha256":  "33dd8fe5c3d3f7281f3df0437d973c2f93970688b4ccaf1f06e843320417491a",
+    "notes":  "Guild Manager can now be minimized to a live top-bar status pill while a batch runs. Fixed IGG Management multi-batch account detection, guest bindInfo handling, Create-tab scope refresh, and fail-fast eligibility checks."
 }
