@@ -1,6 +1,6 @@
 {
-    "version":  "3.0.4.5",
-    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.4.5/apex-3.0.4.5.zip",
-    "sha256":  "dd27e58ef171afc21687ae08dd4667c704ed68f288e7817c31ef3140b575515c",
-    "notes":  "Added WinForms UI-thread stall watchdog, accurate SafePost delivery tracking, Health UI feed latency row, NaN/Infinity guard in tiered fleet serialization, bounded GuildJoin UI invokes with cancellation, RDP reconnect auto-resync, and fleet-scaled stale feed threshold."
+    "version":  "3.0.4.6",
+    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.4.6/apex-3.0.4.6.zip",
+    "sha256":  "3f26f341a938c9a8b8cff46676d62ebe5d9c5b571da672bee772c7c5602a1ff4",
+    "notes":  "IGG Link hang fix, closed-kingdom Popularity delivery + Closed from K (2021), Popularity reliability upgrades, supplier gathering fix, and Auto Start subset persistence."
 }
