@@ -1,6 +1,6 @@
 {
-    "version":  "3.0.4.7",
-    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.4.7/apex-3.0.4.7-linux.zip",
-    "sha256":  "9154a46ea536f7302a0db738fc3a8d03b560bbf7c0aa583c190b90b39b94bc09",
-    "notes":  "Same Dominion / Closed Pool Popularity delivery (optional kingdom pin) and live Relay kingdom stock publishing."
+    "version":  "3.0.4.8",
+    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.4.8/apex-3.0.4.8-linux.zip",
+    "sha256":  "f0636996db27ca24ac7ab8dd4a528ecffebbdf5c35d75b59ab1d8b820536abfc",
+    "notes":  "Guild Fest 0/0 attempts refresh deadlock fix, BuyExtra support, Portal mission map hydration, and live diagnostic logging."
 }
