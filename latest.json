@@ -1,6 +1,6 @@
 {
-    "version":  "3.0.4.6",
-    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.4.6/apex-3.0.4.6.zip",
-    "sha256":  "3f26f341a938c9a8b8cff46676d62ebe5d9c5b571da672bee772c7c5602a1ff4",
-    "notes":  "IGG Link hang fix, closed-kingdom Popularity delivery + Closed from K (2021), Popularity reliability upgrades, supplier gathering fix, and Auto Start subset persistence."
+    "version":  "3.0.4.7",
+    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.4.7/apex-3.0.4.7.zip",
+    "sha256":  "dee07cf7fee558102f396e56abc3dbe2f22739d828d3a9e8674eb2640885812d",
+    "notes":  "Same Dominion / Closed Pool Popularity delivery (optional kingdom pin) and live Relay kingdom stock publishing."
 }
