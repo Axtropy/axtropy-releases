@@ -1,6 +1,6 @@
 {
-    "version":  "3.0.4.8",
-    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.4.8/apex-3.0.4.8.zip",
-    "sha256":  "895b6e0c593b643987f5941d673c582e3985654d6e6d6cd3ab8efc74fd09ef48",
-    "notes":  "Guild Fest 0/0 attempts refresh deadlock fix, BuyExtra support, Portal mission map hydration, and live diagnostic logging."
+    "version":  "3.0.4.9",
+    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.4.9/apex-3.0.4.9.zip",
+    "sha256":  "2b30102caf4460f93b4f2c55e7c1f57460e377fe41173676db6adcd3bf709ff9",
+    "notes":  "Guild Command Center with writable Min Might, same-kingdom guild list auto-load, disband confirmation fix, universal Restricted from K setting, and RDP UI-stall fixes."
 }
