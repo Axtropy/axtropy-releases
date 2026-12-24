@@ -1,6 +1,6 @@
 {
-    "version":  "3.0.4.9",
-    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.4.9/apex-3.0.4.9.zip",
-    "sha256":  "2b30102caf4460f93b4f2c55e7c1f57460e377fe41173676db6adcd3bf709ff9",
-    "notes":  "Guild Command Center with writable Min Might, same-kingdom guild list auto-load, disband confirmation fix, universal Restricted from K setting, and RDP UI-stall fixes."
+  "version": "3.0.5.0",
+  "url": "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.5.0/apex-3.0.5.0.zip",
+  "sha256": "886446d53ed5ef525a76757b96671c18be5c1af76545ec8d20f07ca40aeb0c56",
+  "notes": "Manual Start now works for single and multiple accounts with Auto-start off. Dashboard refreshes use cached settings, and account rows show specific connection failures with guidance in the details panel."
 }
