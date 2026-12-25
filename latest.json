@@ -1,6 +1,6 @@
 {
-    "version":  "3.0.6.5",
-    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.6.5/apex-3.0.6.5.zip",
-    "sha256":  "cb541ba89ed4bb68066e3a0a824299317aa38d2b07b1490ee0c398ce782eef19",
-    "notes":  "Popularity tab now displays per-guild gift capacity chips across all active supplier guilds, plus a Guild Filter on the order form and Supplier Pool so orders can be strictly fulfilled by accounts in the selected guild."
+    "version":  "3.0.6.6",
+    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.6.6/apex-3.0.6.6.zip",
+    "sha256":  "a9647e237e588d31508005ca19c6c5bc112ef528cf67b0f9c37c698f58e7a88c",
+    "notes":  "Fix 545-account UI stalls (\u0027no data for Xs\u0027) by batching ProtectionProbe invokes 5x, throttling MailCommands with UI-queue backpressure, logging slow InvokeBounded callbacks, and adding a 4s _uiTarget fallback for starved WebView2 fleet updates."
 }
