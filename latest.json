@@ -1,6 +1,6 @@
 {
-  "version": "3.0.5.3",
-  "url": "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.5.3/apex-3.0.5.3.zip",
-  "sha256": "a80b88213fe5368c822184410d3abdbe74b6961d123484840edd1d6c0478568b",
-  "notes": "Fixes false 8/8 march-slot busy refusals when joining rallies by ignoring empty Type 0 standby slots in DM.MarchEventData."
+    "version":  "3.0.5.4",
+    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.5.4/apex-3.0.5.4.zip",
+    "sha256":  "d962e6d789cb429d90b3267c355b4b5b599a6c31abc9cf69e33311df3fe2f1e9",
+    "notes":  "Fixes rally detail-open verification before joining, \u003e13-byte leader handling, multi-rally concurrency/safety (holder cleanup on cancel/fault, CombatPacer rollback, RallyBoots/ReinTarget/WonderAutoJoin guards), and UI parity fixes."
 }
