@@ -1,6 +1,6 @@
 {
-    "version":  "3.0.6.0",
-    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.6.0/apex-3.0.6.0.zip",
-    "sha256":  "e231677f96791d7862ddb96597ed5dcc56439b4a0b1c61c8094a1a4632e06b0e",
-    "notes":  "Fixes rally composition lock fallback \u0026 room-clamp logging, multi-rally detail slot selection, first-join GearSwitch session drop, personal/guild/out-of-guild mail commands (including bank commands like !guild), live Apex actions in the Log tab, 300-2000ms default join delays, context-menu typeahead, and live guild roster reload."
+    "version":  "3.0.6.1",
+    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.6.1/apex-3.0.6.1.zip",
+    "sha256":  "2624178453b90dbadda776264a184e8a790ca4457f88119ccb6cf4bd28636ac4",
+    "notes":  "Fix RDP UI stalls and guild-chat delays on large fleets: serialize \u0026 pace mail-command polling, gate per-account config checks, move GetLiveAccountRecordsCached and Health/Rallies reads off the WinForms UI thread, fix HiveReturn.NextEvents NullReferenceException spam, and add GC/heap telemetry to ui WATCHDOG."
 }
