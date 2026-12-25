@@ -1,6 +1,6 @@
 {
-    "version":  "3.0.6.4",
-    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.6.4/apex-3.0.6.4.zip",
-    "sha256":  "ec7158cbd82457bd97cb1895cc3340a35e05a71ecdc05b49984c3203229527a3",
-    "notes":  "Add AccountWindow thread-callback queue diagnostics (legacyCb, legacyQ, legacyQPeek) to ui WATCHDOG to pinpoint the 0xC157 legacy UI-thread blocker."
+    "version":  "3.0.6.5",
+    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.6.5/apex-3.0.6.5.zip",
+    "sha256":  "cb541ba89ed4bb68066e3a0a824299317aa38d2b07b1490ee0c398ce782eef19",
+    "notes":  "Popularity tab now displays per-guild gift capacity chips across all active supplier guilds, plus a Guild Filter on the order form and Supplier Pool so orders can be strictly fulfilled by accounts in the selected guild."
 }
