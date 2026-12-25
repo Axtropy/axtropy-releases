@@ -1,6 +1,6 @@
 {
-  "version": "3.0.5.0",
-  "url": "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.5.0/apex-3.0.5.0-linux.zip",
-  "sha256": "b22b3ac48d79bf3c083587ee95648a1225ede24f888b669f6694d3df6daf63ba",
-  "notes": "Manual Start now works for single and multiple accounts with Auto-start off. Dashboard refreshes use cached settings, and account rows show specific connection failures with guidance in the details panel."
+  "version": "3.0.5.1",
+  "url": "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.5.1/apex-3.0.5.1-linux.zip",
+  "sha256": "dc2bbc32c43cc7fb1b6b13d37220b7736c5cac13b18582e78528ee1c186ef2a5",
+  "notes": "Multi-rally concurrent filling across Wonder, Castle, and Darknest rallies with per-account pacing; off-UI march slot reads and heartbeat poll wake-up to prevent UI stalls; all 52 bank commands shown and runnable in the Commands UI with automatic defaults for brand-new accounts; explicit refusal for castle rally leader names over 13 UTF-8 bytes."
 }
