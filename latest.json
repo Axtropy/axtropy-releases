@@ -1,6 +1,6 @@
 {
-    "version":  "3.0.6.1",
-    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.6.1/apex-3.0.6.1.zip",
-    "sha256":  "2624178453b90dbadda776264a184e8a790ca4457f88119ccb6cf4bd28636ac4",
-    "notes":  "Fix RDP UI stalls and guild-chat delays on large fleets: serialize \u0026 pace mail-command polling, gate per-account config checks, move GetLiveAccountRecordsCached and Health/Rallies reads off the WinForms UI thread, fix HiveReturn.NextEvents NullReferenceException spam, and add GC/heap telemetry to ui WATCHDOG."
+    "version":  "3.0.6.2",
+    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.6.2/apex-3.0.6.2.zip",
+    "sha256":  "985ce425eca415cb18d7ca159124d372f5f15d8de927c436c897f1bfb8123518",
+    "notes":  "Client-account start/stop priority, parked AccountWindow redraw suppression, scaled LOH compaction threshold, off-thread RssAsk lookup, and WinForms UI pump watchdog telemetry."
 }
