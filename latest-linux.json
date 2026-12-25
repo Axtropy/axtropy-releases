@@ -1,6 +1,6 @@
 {
-  "version": "3.0.5.1",
-  "url": "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.5.1/apex-3.0.5.1-linux.zip",
-  "sha256": "dc2bbc32c43cc7fb1b6b13d37220b7736c5cac13b18582e78528ee1c186ef2a5",
-  "notes": "Multi-rally concurrent filling across Wonder, Castle, and Darknest rallies with per-account pacing; off-UI march slot reads and heartbeat poll wake-up to prevent UI stalls; all 52 bank commands shown and runnable in the Commands UI with automatic defaults for brand-new accounts; explicit refusal for castle rally leader names over 13 UTF-8 bytes."
+  "version": "3.0.5.2",
+  "url": "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.5.2/apex-3.0.5.2-linux.zip",
+  "sha256": "875cfc7dd510b7d60245e90f191bbf64d6d243d28b9a360bde4a2488ce0ad989",
+  "notes": "Bank commands now behave and display like all other commands under the single Use commands switch (removed stale Bank off badges and prompts); default bank scalars enable bank chat when banksettings.json is absent, and saving bank commands auto-syncs the bank while Use commands is on."
 }
