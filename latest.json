@@ -1,6 +1,6 @@
 {
-    "version":  "3.0.5.4",
-    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.5.4/apex-3.0.5.4.zip",
-    "sha256":  "d962e6d789cb429d90b3267c355b4b5b599a6c31abc9cf69e33311df3fe2f1e9",
-    "notes":  "Fixes rally detail-open verification before joining, \u003e13-byte leader handling, multi-rally concurrency/safety (holder cleanup on cancel/fault, CombatPacer rollback, RallyBoots/ReinTarget/WonderAutoJoin guards), and UI parity fixes."
+    "version":  "3.0.6.0",
+    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.6.0/apex-3.0.6.0.zip",
+    "sha256":  "e231677f96791d7862ddb96597ed5dcc56439b4a0b1c61c8094a1a4632e06b0e",
+    "notes":  "Fixes rally composition lock fallback \u0026 room-clamp logging, multi-rally detail slot selection, first-join GearSwitch session drop, personal/guild/out-of-guild mail commands (including bank commands like !guild), live Apex actions in the Log tab, 300-2000ms default join delays, context-menu typeahead, and live guild roster reload."
 }
