@@ -1,6 +1,6 @@
 {
-    "version":  "3.0.6.2",
-    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.6.2/apex-3.0.6.2-linux.zip",
-    "sha256":  "ee6845772e36933fc4558f4f3e495c2d934e630e64bb406c2b46f38ff9906482",
-    "notes":  "Client-account start/stop priority, parked AccountWindow redraw suppression, scaled LOH compaction threshold, off-thread RssAsk lookup, and WinForms UI pump watchdog telemetry."
+    "version":  "3.0.6.3",
+    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.6.3/apex-3.0.6.3-linux.zip",
+    "sha256":  "c887cb09f8a693320c0247ddb5a2049b4533b8ae516790cf7827947f96a054f1",
+    "notes":  "Show the full 4-part Apex version on the boot screen and release partial boot loads after 6s when an invalid/skipped account folder prevents reaching the on-disk acc.json count."
 }
