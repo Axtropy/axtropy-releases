@@ -1,6 +1,6 @@
 {
-    "version":  "3.0.6.3",
-    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.6.3/apex-3.0.6.3-linux.zip",
-    "sha256":  "c887cb09f8a693320c0247ddb5a2049b4533b8ae516790cf7827947f96a054f1",
-    "notes":  "Show the full 4-part Apex version on the boot screen and release partial boot loads after 6s when an invalid/skipped account folder prevents reaching the on-disk acc.json count."
+    "version":  "3.0.6.4",
+    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.6.4/apex-3.0.6.4-linux.zip",
+    "sha256":  "a57833c6730c066fac41a9d74ec24c8b1fa85217a390d1623f7d7e696825d852",
+    "notes":  "Add AccountWindow thread-callback queue diagnostics (legacyCb, legacyQ, legacyQPeek) to ui WATCHDOG to pinpoint the 0xC157 legacy UI-thread blocker."
 }
