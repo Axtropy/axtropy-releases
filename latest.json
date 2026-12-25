@@ -1,6 +1,6 @@
 {
-  "version": "3.0.5.2",
-  "url": "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.5.2/apex-3.0.5.2.zip",
-  "sha256": "e1cf5051ebe11e31cb8b929d405fa9d4477ade261d60ab90b854f093bf5f2188",
-  "notes": "Bank commands now behave and display like all other commands under the single Use commands switch (removed stale Bank off badges and prompts); default bank scalars enable bank chat when banksettings.json is absent, and saving bank commands auto-syncs the bank while Use commands is on."
+  "version": "3.0.5.3",
+  "url": "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.5.3/apex-3.0.5.3.zip",
+  "sha256": "a80b88213fe5368c822184410d3abdbe74b6961d123484840edd1d6c0478568b",
+  "notes": "Fixes false 8/8 march-slot busy refusals when joining rallies by ignoring empty Type 0 standby slots in DM.MarchEventData."
 }
