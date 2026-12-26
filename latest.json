@@ -1,6 +1,6 @@
 {
-  "version": "3.0.6.8",
-  "url": "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.6.8/apex-3.0.6.8.zip",
-  "sha256": "6153767643cc6b57a68babb1f5850dc4c9d217fd736a9f191751d77545204fee",
-  "notes": "Combined update from 3.0.6.6 or 3.0.6.7. Keeps fleet updates flowing during engine delays, prevents duplicate IGG sign-ins, expires delayed requests, recovers blank windows and pauses repeated failures. Active verification pages stay open for the operator."
+  "version": "3.0.6.9",
+  "url": "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.6.9/apex-3.0.6.9.zip",
+  "sha256": "53f32f04c79570c2ab10e58ed649e7edb019d9086d0cd88c158e828741207dc4",
+  "notes": "Popularity delivery safeguards. Blocks overlapping orders for the same recipient and pauses uncertain sends for receipt verification. Check the actual total before resuming any order flagged for review, including orders interrupted by the update."
 }
