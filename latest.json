@@ -1,6 +1,6 @@
 {
-  "version": "3.0.6.9",
-  "url": "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.6.9/apex-3.0.6.9.zip",
-  "sha256": "53f32f04c79570c2ab10e58ed649e7edb019d9086d0cd88c158e828741207dc4",
-  "notes": "Popularity delivery safeguards. Blocks overlapping orders for the same recipient and pauses uncertain sends for receipt verification. Check the actual total before resuming any order flagged for review, including orders interrupted by the update."
+  "version": "3.0.7.0",
+  "url": "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.7.0/apex-3.0.7.0.zip",
+  "sha256": "99441fe92dfe83b8ea3d9f6f44da80ccba7895c71da8e04ab644aed47b1c08c4",
+  "notes": "Popularity now reserves uncertain deliveries while sending the rest. Configure kingdom ranges and priority pools, edit targets, review delivery history, and use the 1K and 10K presets. Confirm additional orders separately. Verify unresolved quantities with the recipient before resuming."
 }
