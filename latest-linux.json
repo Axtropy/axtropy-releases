@@ -1,6 +1,6 @@
 {
-  "version": "3.0.7.2",
-  "url": "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.7.2/apex-3.0.7.2-linux.zip",
-  "sha256": "d061adcd9cdbae0f8e2245018c9a37b625d6bef29414f6288b83db8191279b1d",
-  "notes": "Popularity restores saved ranges at startup and adds Closed KD alongside Dom 1-4 and Open KD. Client receipts include order duration, Telegram and website details. Pick Rose Knight, Oath Keeper, Incinerator or Crystal and turn Gift pose on or off. Apex remembers your choices on this device."
+  "version": "3.0.7.3",
+  "url": "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.7.3/apex-3.0.7.3-linux.zip",
+  "sha256": "00b483cf67c9db0ebeb4d7fbf501d739ac130403934b1f46b33a9c0a49f8ef3c",
+  "notes": "Popularity batches now use available stock up to Apex's 99-box ceiling, respecting daily allowance, lower configured limits and order balance. Eligible reconnect batches can recover separately. Check uncertain quantities against the actual receipt before resuming."
 }
