@@ -1,6 +1,6 @@
 {
-  "version": "3.0.7.1",
-  "url": "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.7.1/apex-3.0.7.1.zip",
-  "sha256": "fa768c459a13c27afa7f94d520b6b5ff229dde49d4ec3064b3994a3a57c20810",
-  "notes": "Popularity checks supplier connections before sending. Eligible shortfalls up to 30% can retry once after a reconnect and repeated inventory checks. Review ambiguous or larger gaps manually. Find past orders in Records and save client receipts as PNG."
+  "version": "3.0.7.2",
+  "url": "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.7.2/apex-3.0.7.2.zip",
+  "sha256": "4d5d14dd4ad9099e8e079b6f2c1302140592b61fbccff5babac64edc7bc7212c",
+  "notes": "Popularity restores saved ranges at startup and adds Closed KD alongside Dom 1-4 and Open KD. Client receipts include order duration, Telegram and website details. Pick Rose Knight, Oath Keeper, Incinerator or Crystal and turn Gift pose on or off. Apex remembers your choices on this device."
 }
