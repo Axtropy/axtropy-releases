@@ -1,6 +1,6 @@
 {
-    "version":  "3.0.6.7",
-    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.6.7/apex-3.0.6.7.zip",
-    "sha256":  "b63e77a199aac7e5b21d90b191003c09d6908ffb4f527d18484805dfbd890c38",
-    "notes":  "Fleet dashboard responsiveness: dedicated WebView2 STA thread, bounded/prioritized EngineDispatch, reversible hidden legacy grid throttling, independent remote delivery, 8-frame ordered FleetOutbox recovery, batched row flashes \u0026 fast selection, engine-delay status indicator, RecurringWork post-scan timestamp fix, and matching apex-edge engineWaitSec + org-isolation guard. Verified synthetically across 545- and 927-account Windows and Linux builds; live RDP \u0026 Linux/Wine field checks pending."
+  "version": "3.0.6.8",
+  "url": "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.6.8/apex-3.0.6.8.zip",
+  "sha256": "6153767643cc6b57a68babb1f5850dc4c9d217fd736a9f191751d77545204fee",
+  "notes": "Combined update from 3.0.6.6 or 3.0.6.7. Keeps fleet updates flowing during engine delays, prevents duplicate IGG sign-ins, expires delayed requests, recovers blank windows and pauses repeated failures. Active verification pages stay open for the operator."
 }
