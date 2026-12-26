@@ -1,6 +1,6 @@
 {
-    "version":  "3.0.6.6",
-    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.6.6/apex-3.0.6.6.zip",
-    "sha256":  "a9647e237e588d31508005ca19c6c5bc112ef528cf67b0f9c37c698f58e7a88c",
-    "notes":  "Fix 545-account UI stalls (\u0027no data for Xs\u0027) by batching ProtectionProbe invokes 5x, throttling MailCommands with UI-queue backpressure, logging slow InvokeBounded callbacks, and adding a 4s _uiTarget fallback for starved WebView2 fleet updates."
+    "version":  "3.0.6.7",
+    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.6.7/apex-3.0.6.7.zip",
+    "sha256":  "b63e77a199aac7e5b21d90b191003c09d6908ffb4f527d18484805dfbd890c38",
+    "notes":  "Fleet dashboard responsiveness: dedicated WebView2 STA thread, bounded/prioritized EngineDispatch, reversible hidden legacy grid throttling, independent remote delivery, 8-frame ordered FleetOutbox recovery, batched row flashes \u0026 fast selection, engine-delay status indicator, RecurringWork post-scan timestamp fix, and matching apex-edge engineWaitSec + org-isolation guard. Verified synthetically across 545- and 927-account Windows and Linux builds; live RDP \u0026 Linux/Wine field checks pending."
 }
