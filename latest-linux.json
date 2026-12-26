@@ -1,6 +1,6 @@
 {
-  "version": "3.0.7.0",
-  "url": "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.7.0/apex-3.0.7.0-linux.zip",
-  "sha256": "191bf1b640fd2bd30370135203eb7cd8783642751657f0e180c7b96de8898ef2",
-  "notes": "Popularity now reserves uncertain deliveries while sending the rest. Configure kingdom ranges and priority pools, edit targets, review delivery history, and use the 1K and 10K presets. Confirm additional orders separately. Verify unresolved quantities with the recipient before resuming."
+  "version": "3.0.7.1",
+  "url": "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.7.1/apex-3.0.7.1-linux.zip",
+  "sha256": "42360768f4a5712d13fd68b1fc64376401b962f55b56fa52a0ac3e3c33f59b98",
+  "notes": "Popularity checks supplier connections before sending. Eligible shortfalls up to 30% can retry once after a reconnect and repeated inventory checks. Review ambiguous or larger gaps manually. Find past orders in Records and save client receipts as PNG."
 }
