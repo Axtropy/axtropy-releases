@@ -1,6 +1,6 @@
 {
-  "version": "3.0.7.3",
-  "url": "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.7.3/apex-3.0.7.3.zip",
-  "sha256": "7e2297734bd5bfb01e04629020036ee476cef4a47c737fbe027f828fc520f338",
-  "notes": "Popularity batches now use available stock up to Apex's 99-box ceiling, respecting daily allowance, lower configured limits and order balance. Eligible reconnect batches can recover separately. Check uncertain quantities against the actual receipt before resuming."
+    "version":  "3.0.7.4",
+    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.7.4/apex-3.0.7.4.zip",
+    "sha256":  "125ffb0805eab076393467a15eb1731f4d4ca4657576e7ff386db0f9fc0a10f0",
+    "notes":  "Combat automation reliability overhaul (standard Winged Boots 1039/1121/1122 excluding Expedition 6218, strict Mystic Carpet 1272 isolation, march-identity tracking and blocked-march fix, safe acceleration verification, 10-state own-rally lifecycle with 2s safety margin, War Hall/Vanguard coordination, AutoCarpet rally-instance tracking, bounded UI dispatch, ID-only auth) plus special-character 3-char guild tags (#, *, -, @)."
 }
