@@ -1,6 +1,6 @@
 {
-    "version":  "3.0.7.4",
-    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.7.4/apex-3.0.7.4-linux.zip",
-    "sha256":  "013d5d5f8e86302f059cac3adfcf81aeb1f209465a321198111bc7548bb97049",
-    "notes":  "Combat automation reliability overhaul (standard Winged Boots 1039/1121/1122 excluding Expedition 6218, strict Mystic Carpet 1272 isolation, march-identity tracking and blocked-march fix, safe acceleration verification, 10-state own-rally lifecycle with 2s safety margin, War Hall/Vanguard coordination, AutoCarpet rally-instance tracking, bounded UI dispatch, ID-only auth) plus special-character 3-char guild tags (#, *, -, @)."
+    "version":  "3.0.7.5",
+    "url":  "https://github.com/Axtropy/axtropy-releases/releases/download/v3.0.7.5/apex-3.0.7.5-linux.zip",
+    "sha256":  "02a895dbb7e1080097c7fa4e4cbb92cdf0d2ebd3125a54cbfc0e2aa58e63bb2f",
+    "notes":  "Apex 3.0.7.5: engine !abort command, whitelist/blacklist by player name, OtherLogin reconnect guard, and aimed familiar attacks (CS 8226)."
 }
